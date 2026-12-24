@@ -1,7 +1,7 @@
 # Secret puzzles (late-game and story)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-31
+**last_reconciled:** 2026-12-24
 
 Source numbers in brackets: [35] https://blueprince.wiki.fextralife.com/Puzzles ; [37] https://blueprince.wiki.fextralife.com/Endings ; [36] https://blueprince.wiki.fextralife.com/Locations ; [48] https://blueprince.wiki.fextralife.com/Shops ; [52] https://www.reddit.com/r/BluePrince/comments/1jxyk9y/progress_routeguide_and_general_tips/ ; [53] https://www.reddit.com/r/BluePrince/comments/1k0jhq2/endgame_progress_route_major_spoilers_within/ ; [56] https://www.truetrophies.com/game/Blue-Prince/walkthrough/2
 
@@ -18,8 +18,8 @@ _source: P1 research 2026-10-31 refs [35][36] · capture: web_fetch · confidenc
 P2 names the seven angel statues by what each holds, in order: Hoe, Pizza Spatula, Rake, Chimney Brush, Broom, Horse Whip, then the Scepter, which opens the path to the Catacombs; the Scythe opens the exit to the south underground. The seven count agrees with P1.
 _source: P2 research 2026-10-31 refs [5] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
-What the candle walls hold is reported three ways. P1: the first wall drops two Ivory Dice and an Upgrade Disk for the Cloister. TrueTrophies: the wall by the entrance holds an Upgrade Disk and 6 dice the first time (2 dice afterwards), and a second candle wall holds a Diary Key and a Mora Jai box. TrueAchievements: the first candle wall gives an Allowance Token and the Diary Key. Which wall holds the Diary Key, the Mora Jai box and the Allowance Token is unresolved.
-_source: P1 research 2026-10-31 refs [35][36] and P2 research 2026-10-31 refs [5][13][24] · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Contradicted across sources -- see notes]
+What the candle walls hold: the near pair of candles, on the left as you enter the main chamber, opens onto an Upgrade Disk and Ivory Dice (the wiki counts four dice the first time, TrueTrophies six; two on later days). The far pair opens Clara Epsen's tomb, with the Diary Key behind the portrait and a violet Mora Jai box, which holds the Allowance Token. TrueAchievements puts the key and token at the first wall; the wiki and TrueTrophies agree against it.
+_source: https://blueprince.wiki.gg/wiki/Tomb (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
 ## Antechamber levers
 

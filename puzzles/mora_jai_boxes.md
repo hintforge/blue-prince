@@ -1,7 +1,7 @@
 # Mora Jai boxes
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-01
+**last_reconciled:** 2026-12-24
 
 Source numbers in brackets: [35] https://blueprince.wiki.fextralife.com/Puzzles (edited 2026-10-22); [56] https://www.truetrophies.com/game/Blue-Prince/walkthrough/2
 
@@ -42,5 +42,5 @@ _source: P1 research 2026-10-31 refs [35][56] · capture: web_fetch · confidenc
 The eight targets are tied to the Inner Sanctum's realm names: black (Orinda Aries), red (Fenn Aries), green (Nuance), yellow (Arch Aries), orange (Corarica), violet (Eraja), pink (Verra), white (Mora Jai).
 _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
-Later allowance-token boxes named: the Tunnel (drafted on Rank 9, the box at the end), the Tomb (behind the lit candle wall, with the Diary Key), the Underground (second floor of the rotating gear, a "+2 allowance" box), and one box in each of the eight Inner Sanctum rooms after its sigil. That is 7 named sites plus 8 Sanctum rooms (15 boxes) against the 8 boxes P1 listed; the P2 inventory is incomplete, and which Tomb wall holds the box is disputed (see `puzzles/secret_puzzles.md`).
-_source: P2 research 2026-10-31 refs [5][24] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
+The full list of boxes that hold a token, 17 in all: the Master Bedroom, Trading Post, Tomb, Solarium, Lost & Found, Tunnel (only one drafted into Rank 9), Closed Exhibit, the Underpass, the seventh room on P1's list (named above), and eight in the Inner Sanctum. Boxes elsewhere hold a note, not a token.
+_source: https://blueprince.wiki.gg/wiki/Mora_Jai_Box (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]

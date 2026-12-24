@@ -1,7 +1,7 @@
 # Utility Closet light-panel puzzle (V.A.C. indicators)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-31
+**last_reconciled:** 2026-12-24
 
 Source numbers in brackets are the P2 research result's numbering, listed in `## Sources`. Puzzle tier is 0: nothing here is volunteered; the clue and the step-by-step solution sit on separate tiers below.
 _source: P2 research 2026-10-31 refs [9] · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
@@ -11,8 +11,8 @@ _source: P2 research 2026-10-31 refs [9] · capture: derived · confidence: medi
 > **Cross-system dependency** -- see `dependencies.md` DEP-021.
 > **Cross-system dependency** -- see `dependencies.md` DEP-022.
 
-Six V.A.C. indicator lights in a Utility Closet change colour when clicked. Solving them raises a hidden lever; the same closet also holds the other breaker-style switches (Gymnasium negative effects off, Darkroom lights, Garage power). The page does not describe a "fuse-box colour" puzzle inside the Gemstone Cavern itself, and it says only "this room" without naming which Utility Closet; P1's wording (a fuse box of six coloured lights that unlocks the cavern) is therefore left unresolved: the result does not say whether the two descriptions are the same puzzle.
-_source: P2 research 2026-10-31 refs [9] · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+Six V.A.C. indicator lights in a Utility Closet change colour when clicked. Solving them raises a hidden lever; the same closet also holds the other breaker-style switches (Gymnasium negative effects off, Darkroom lights, Garage power). This is the puzzle that opens the Gemstone Cavern: P1's "fuse box of six coloured lights" is the same six indicators. There is only one kind of Utility Closet, so any day's closet will do. The switches go back to their starting state each night; the lever's result is permanent.
+_source: P2 research 2026-10-31 refs [9] ; https://blueprince.wiki.gg/wiki/Utility_Closet ; https://blueprince.wiki.gg/wiki/Gemstone_Cavern (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]
 
 The clues are in a note in the Mail Room and in an email on an access terminal; the clue locations (the Mail Room note, a computer, Office emails) are given by two sources, one of them only a video description.
 _source: P2 research 2026-10-31 refs [13][26] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]

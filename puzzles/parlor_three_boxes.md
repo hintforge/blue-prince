@@ -1,7 +1,7 @@
 # Parlor three-box puzzle
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-01
+**last_reconciled:** 2026-12-24
 
 Source numbers in brackets: [35] https://blueprince.wiki.fextralife.com/Puzzles (edited 2026-10-22); [41] https://gamerant.com/blue-prince-achievement-guide-get-all-trophies-complete-trophy-walkthrough/ ; [42] https://www.fdaytalk.com/blue-prince-trophy-guide/ ; [43] https://nerdflakes.com/blue-prince-achievement-guide-complete-100-roadmap/ ; [44] https://insider-gaming.com/complete-blue-prince-achievements-list/
 
@@ -26,8 +26,8 @@ _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: m
 Lvl 3 (worked example): the page's worked example gives the Blue box.
 _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
-P2's TrueTrophies (pages 11 and 13, references [4] and [9]) words the rule as three boxes and one Wind-up Key, where one box lies, one tells the truth and one is "free"; P1's wiki says at least one box's statements are entirely true and at least one entirely false. The two framings are not reconciled. A Parlor with the two-Wind-up-Key upgrade gives about a 66 percent chance when guessing blind.
-_source: P2 research 2026-10-31 refs [4][9] · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+The rule as the letter in the room words it: at least one box shows only true statements, at least one box shows only false statements, and only one box holds the prize; the third box can be either. TrueTrophies' "one lies, one tells the truth, one is free" says the same in fewer words. A Parlor with the two-Wind-up-Key upgrade gives about a 66 percent chance when guessing blind.
+_source: https://blueprince.wiki.gg/wiki/Parlor (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]
 
 ## Reward link
 

@@ -1,7 +1,7 @@
 # A late board puzzle and what it leads to (late-game)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-31
+**last_reconciled:** 2026-12-24
 
 Source numbers in brackets are the P2 research result's numbering, listed in `## Sources`; the earlier chess lines from P1 sit in `puzzles/secret_puzzles.md`. Every line of this file is held at the late-game tier or above.
 _source: P2 research 2026-10-31 refs [5][6] · capture: derived · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_
@@ -58,13 +58,13 @@ _source: P2 research 2026-10-31 refs [5][6][14] · capture: browser_fetch · con
 One TrueTrophies row says the Scepter path runs through the Rook power and then the King power; another row of the same result says to choose the Knight power, then the King power, then the Rook power (which triggers a cutscene and opens a passage). P1 describes a "castle move" (the Rook or King power set one day and the other the next day). The order is unresolved.
 _source: P2 research 2026-10-31 refs [5] · capture: browser_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Contradicted across sources -- see notes]
 
-The next step is run at 1:30 in-game with an empty inventory and the Southern Cross constellation active; the result lists twelve star counts at which this works (9, 13, 16, 25, 29, 32, 33, 36, 40, 45, 46, 49). The Observatory table elsewhere in the same result gives the Southern Cross as a 5-star constellation, which does not match any of those counts; the result does not explain the difference.
+The next step is run at 1:30 in-game with an empty inventory and the Southern Cross constellation active; the result lists twelve star counts at which this works (9, 13, 16, 25, 29, 32, 33, 36, 40, 45, 46, 49). Both numbers are right: the constellation is made of 5 stars, and it can be picked when your star total is one of those counts, or exactly 5 (https://blueprince.wiki.gg/wiki/Constellations, read 2026-12-24).
 _source: P2 research 2026-10-31 refs [5][9] · capture: browser_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 Set the rotary clock to 1:09, turn it clockwise to 1:15, then counter-clockwise to "EAST"; the Key of Aries appears. P1's Reddit source gives the same three settings (0109, 0115, and 1226 as EAST).
 _source: P2 research 2026-10-31 refs [5] · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
-Next, the Blessing of the Monk (13, 29, 45, 61 or 77 coins at the Shrine, by days) is taken, and the day is ended inside the Treasure Trove so that it is offered as an Outer Room; opening its trunk gives the Royal Scepter. A separate row says the Treasure Trove, with a gem and a red letter inside, sits behind a second-floor gate in the Mechanarium chain; the two access routes are not reconciled.
+Next, the Blessing of the Monk (13, 29, 45, 61 or 77 coins at the Shrine, by days) is taken, and the day is ended inside the Treasure Trove so that it is offered as an Outer Room; opening its trunk gives the Royal Scepter. The gate on the upper rotating gear is where the Treasure Trove's floorplan is found; the Blessing of the Monk then lets you draft that room on the West Path (https://blueprince.wiki.gg/wiki/Royal_Scepter and https://blueprince.wiki.gg/wiki/Safes, read 2026-12-24).
 _source: P2 research 2026-10-31 refs [5][9] · capture: browser_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 ## Sources

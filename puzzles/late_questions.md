@@ -1,7 +1,7 @@
 # A late set of questions (late-game and story)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-31
+**last_reconciled:** 2026-12-24
 
 Source numbers in brackets are the P2 research result's numbering, listed in `## Sources`. Every line of this file is held at the late-game tier or above; the answer list is held at the story tier because its answers are lore terms and names.
 _source: P2 research 2026-10-31 refs [10][14] · capture: derived · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_
@@ -13,7 +13,7 @@ _source: P2 research 2026-10-31 refs [10][14] · capture: derived · confidence:
 The exam is taken in the ninth Classroom after nine Classrooms are built in one go (the Schoolhouse, drafted as the Outer Room, adds the other eight Classroom plans; a Classroom costs 1 gem and is L-shaped). It runs on a real-time 30-minute timer. Once an answer is chosen it cannot be changed, and the answers never change between attempts. An A (45 of 46) or A+ (46 of 46) is needed; the result and the trophy arrive next day in the Entrance Hall envelope or on the Entrance table.
 _source: P2 research 2026-10-31 refs [10][14] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · achievement: diploma_trophy · achievement-hidden: yes · trigger_type: mastery · missable: no_ [Single source -- verify · class:editorial-en]
 
-Question count: both P2 pages say 46 multiple-choice questions, not 40 (TrueTrophies and TrueAchievements are one publisher network). P1's guides said a 40-question exam; the two counts are unreconciled.
+Question count: both P2 pages say 46 multiple-choice questions, not 40 (TrueTrophies and TrueAchievements are one publisher network). P1's guides said a 40-question exam, which cannot be right if wiki.gg's pass mark holds: an A- is enough, at 42 correct answers (https://blueprince.wiki.gg/wiki/Trophies, read 2026-12-24), where TrueTrophies asks for 45.
 _source: P2 research 2026-10-31 refs [10][14] · capture: browser_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Contradicted across sources -- see notes]
 
 Aids named for the Classroom route: the Gemstone Cavern, bacon and eggs, the Freezer, the Ornate Compass (Showroom, 50 coins, kept in the Coat Check) and a chess power listed as "Power of the Rook" (the same row elsewhere calls the Rook power "Resilience of the Rook").

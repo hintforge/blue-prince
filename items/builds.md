@@ -1,7 +1,7 @@
 # Blue Prince -- Builds and strategies
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-31
+**last_reconciled:** 2026-12-24
 
 There are no loadouts in the usual sense; "builds" are drafting habits plus which permanent upgrades and items you chase. Advice here is community opinion, not rules; where it is one player's view it says so. Source numbers in brackets are listed in `## Sources`. Design note: where a plan here repeats an achievement goal, `achievements.md` owns the trigger, `mechanics.md` owns the rule, and this file holds only the player-facing plan; the repetition is intentional and each copy keeps its own tier.
 
@@ -54,11 +54,11 @@ Another plan is held at the late-game tier: the 20-dead-end day (see the late-ga
 Offering 1-80 coins at the Shrine gives one blessing at a time; removing your gold from the bowl ends it and curses you. Blessings: Berry Picker (a berry instead of a floorplan gives a random plan ignoring rarity), Chef, Dancer (pay 1 gem to spin floorplans), Gardener (adds 8 Courtyards), General (5 gems after a Red Room with Red Rooms in 5 ranks), High Roller (ivory die per Shop; 5 extra coins per roll), Monk (call it a day in a house room to draft that room from the grounds next day), Tinkerer (a Mechanical room triggers your experiment). Coin ranges for 3 / 4 / 5 / 6 / 7 days are on the wiki page (for example Dancer 1-2 coins buys 3 days; Monk 13-14). Patch 1.7.3 swapped the three-day Tinkerer and Chef gold amounts "to correctly align their intended blessing thresholds".
 _source: P1 research 2026-10-31 refs [1][61] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-Reddit (2025) says "one coin lets you pay a gem to rotate rooms, three coins a reroll die every time you make a shop, five coins tons of greenhouses"; those figures differ from the wiki page's three-day ranges (which start at 1-2, 3-4 and 5-6 coins) and may reflect the 2025-04 build.
-_source: P1 research 2026-10-31 refs [52][61] · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+What an offering costs: every blessing covers two neighbouring amounts, so the lower one is enough. Three days: Dancer 1, High Roller 3, Gardener 5, Tinkerer 7, General 9, Chef 11, Monk 13, Berry Picker 15. Each further day, up to seven, costs 16 more. The 2025 Reddit figures (one, three, five coins) are the same prices.
+_source: https://blueprince.wiki.gg/wiki/Shrine (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]
 
-P2 (TrueTrophies page 13) gives the cost of each blessing for 3, 4, 5, 6 and 7 days. Day costs as listed: Dancer 1 / 17 / 33 / 49 / 65 (pay 1 gem to spin floorplans); High Roller 3 / 19 / 35 / 51 / 67; Gardener 5 / 21 / 37 / 53 / 69 (adds 8 Courtyards to the draft pool); Chef 7 / 27 / 43 / 59 / 75; Red General 9 / 25 / 41 / 57 / 73; Tinkerer 11 / 23 / 39 / 55 / 71; Monk 13 / 29 / 45 / 61 / 77; Berry Picker 15 / 31 / 47 / 63 / 79. The three-day costs for the Dancer (1), High Roller (3) and Gardener (5) equal the figures the 2025 Reddit post quotes above and sit at the low end of the wiki ranges (for example Dancer 1-2, Monk 13-14), so the apparent Reddit-versus-wiki mismatch may be a reading of ranges against single costs. This is the guide's own comparison, not a source statement. The 2025 Reddit post was not re-read in P2, and the page does not say whether its Chef and Tinkerer three-day amounts (7 and 11) come before or after patch 1.7.3 swapped them, so the conflict stays open.
-_source: P2 research 2026-10-31 refs [9] · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+TrueTrophies page 13 lists the same costs except for two three-day ones, Chef 7 and Tinkerer 11: that is the order before Patch 1.7.3, which swapped those two. Use Tinkerer 7 and Chef 11.
+_source: P2 research 2026-10-31 refs [9] ; P1 research 2026-10-31 refs [1] ; https://blueprince.wiki.gg/wiki/Shrine (read 2026-12-24) · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]
 
 ## Sources
 

@@ -1,7 +1,7 @@
 # Blue Prince -- Support items
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-31
+**last_reconciled:** 2026-12-24
 
 Utility items, keys and where to buy them. The wiki.gg Items page (last edited 2025-06-18) may miss later additions. Source numbers in brackets are listed in `## Sources`.
 
@@ -50,11 +50,11 @@ _source: P1 research 2026-10-31 refs [24] · capture: web_fetch · confidence: m
 
 ## Lock Pick
 
-Whether a Lock Pick gives one attempt per lock or allows retries is disputed: one wiki says one attempt; a Reddit tips post says you can retry and it may work on the second or third try, while its replies split (one never succeeded after a first failure, another opened rooms on a second attempt with a lock-related contraption, others doubt retries).
-_source: P1 research 2026-10-31 refs [24][51] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+A Lock Pick gets one real try per lock: if it fails, trying the same door again does not open it. The exception is the Vestibule, whose doors can be picked again and again. It works only on doors that take a regular key, not on security doors, lockers or trunks. After several failures in a row the next new door opens for certain, so keep trying it on other doors. An older Reddit tips post claimed that retries work; its own replies disagreed.
+_source: https://blueprince.wiki.gg/wiki/Lock_Pick_Kit (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-P2 did not settle it: TrueAchievements describes the Lockpick Kit only as a "chance of being able to open a door without the need for a key", and neither P2 page says whether a lock allows one attempt or retries.
-_source: P2 research 2026-10-31 refs [12][13] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+The first three picks of a day have the best odds, a little over half for the very first, then about one in three; after three successes it falls to about one in five.
+_source: https://blueprince.wiki.gg/wiki/Lock_Pick_Kit (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 A late laboratory effect named "permanently increase lockpicking skill" also exists (P2, TrueAchievements); it is held at the late-game tier because it comes from the satellite-era experiments (`puzzles/late_estate_upgrades.md`).
 _source: P2 research 2026-10-31 refs [13] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
@@ -105,7 +105,7 @@ _source: P1 research 2026-10-31 refs [24][48] · capture: web_fetch · confidenc
 Buy out the entire Showroom (all four shown items) and then the final Trophy of Wealth item for 100 coins; you need about 300 coins in a run (the shop page lists items at 20-80 coins). Not missable.
 _source: P1 research 2026-10-31 refs [25][41][42][43][48] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: trophy_of_wealth · achievement-hidden: no · trigger_type: mastery · missable: no_ [Confirmed: 5 sources, 1 languages]
 
-P2 (TrueAchievements walkthrough page 5): the Showroom (rare) offers 4 of 6 items: Moon Pendant 30, Silver Spoon 30, Chronograph 30, Ornate Compass 50, Emerald Bracelet 60, Master Key 80. After four purchases the Trophy of Wealth item costs 100 gold; the run needs 240 gold (120 with a constellation buff) up to 320. The Sail Sale constellation (half price) first appears at 18 stars, then at 23, 27, 30, 32, 35, 38, 42, 43, 46, 47 and 48. P1's shop page lists items at 20-80 coins, so the lowest price differs between the two.
+P2 (TrueAchievements walkthrough page 5): the Showroom (rare) offers 4 of 6 items: Moon Pendant 30, Silver Spoon 30, Chronograph 30, Ornate Compass 50, Emerald Bracelet 60, Master Key 80. After four purchases the Trophy of Wealth item costs 100 gold; the run needs 240 gold (120 with a constellation buff) up to 320. The Sail Sale constellation (half price) first appears at 18 stars, then at 23, 27, 30, 32, 35, 38, 42, 43, 46, 47 and 48. The wiki's Showroom page gives the rule behind the four: two come from Moon Pendant, Chronograph and Emerald Bracelet, two from Ornate Compass, Silver Spoon and Master Key. It puts the four together at 130 to 220 gold, which only works if one of them costs 20, so P1's lowest price of 20 fits and the 30-gold list has one item too high (the guide's own sum; https://blueprince.wiki.gg/wiki/Showroom and https://blueprince.wiki.gg/wiki/Trophies, read 2026-12-24).
 _source: P2 research 2026-10-31 refs [14] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: trophy_of_wealth · achievement-hidden: no · trigger_type: mastery · missable: no_ [Single source -- verify · class:editorial-en]
 
 The Gift Shop is a secret room that joins the draft pool after the first arrival at the goal room; souvenirs cost 10-400 coins, and the Swim Bird Plushie (110 coins) unlocks a challenge mode.

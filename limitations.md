@@ -85,7 +85,7 @@ Candidates (Stage 0 search 2026-10-31, merged with the P1 and P2 research result
 ## Research gaps carried forward (details live in the file named)
 
 - Controls (still open after P2): default bindings for PlayStation (DualSense), Xbox, Switch 2 (handheld, docked and Joy-Con 2 mouse mode), a Steam Deck gamepad map and verified PC keyboard and mouse defaults (`controls.md`); also whether each console has its own Remapping entry. Settings: exact tab names, every option's range and default, and the graphics, audio, subtitle and language lists (`settings.md`).
-- Unlock chains the research marks incomplete or unlocated after P2: several collectible locations, one carry limit, an inventory count, a repeat rule, one puzzle's location and a few other links and traits are not covered (details in the files named); folded blocks about late-game content stayed unreadable. See `items/upgrades.md`, `puzzles/` and `mechanics.md`.
+- Unlock chains: the collectible locations, the carry limit, the inventory count, the repeat rule and the puzzle's location were filled on 2026-12-24 from wiki.gg pages, whose source text shows what the page folds away. A few late-game links and traits are still not covered. See `items/upgrades.md`, `puzzles/` and `mechanics.md`.
 - Late-game material: P2 added late-game detail (kept at its tiers in `puzzles/`); one late-game reading rule is still not reproduced by any source.
 - Per-room details for all 110 rooms and the "not listed" room variants: not researched. The upgrade list is now in `items/upgrades.md`.
 - The 1.10 patch contents and the Switch 2 / console builds of 1.7.2 and 1.7.3: not found (`mechanics.md` "Versions and platforms").
@@ -97,32 +97,32 @@ Candidates (Stage 0 search 2026-10-31, merged with the P1 and P2 research result
 | Topic | Where | Status |
 |---|---|---|
 | What the stroll button does on consoles (one third-party table against the developer's own notes) | `controls.md` | Developer notes treated as authoritative; the table is marked low reliability. P2 (four sites) shows the third-party "run" wording and the developer's "stroll" name the same faster speed; the table's claim that stroll slows movement stays contradicted |
-| Lock Pick retries (one wiki says one attempt per lock; a Reddit tips post and replies disagree) | `items/support_items.md` | Both kept; unresolved. P2's pages say neither |
-| A set of thresholds that a 2025 Reddit post and the wiki page give differently (patch 1.7.3 swapped two amounts) | `items/builds.md` | Both kept. P2's TrueTrophies table gives the same costs the Reddit post quotes and the low end of the wiki ranges, so the mismatch may be ranges against single costs (the guide's own comparison); whether the table's two swapped amounts pre-date patch 1.7.3 is unknown |
+| Lock Pick retries (one wiki says one attempt per lock; a Reddit tips post and replies disagree) | `items/support_items.md` | Settled on 2026-12-24 from the wiki's own page |
+| A set of thresholds that a 2025 Reddit post and the wiki page give differently (patch 1.7.3 swapped two amounts) | `items/builds.md` | Settled on 2026-12-24 from the wiki's own page; the odd page shows the amounts from before Patch 1.7.3 |
 | The same room is named two ways on two wikis | `mechanics.md` | Naming difference, same room |
 | Room counts per color (one wiki lists 8 per group, the other counts multicolor and added rooms) | `mechanics.md` | Different sets, neither wrong |
 | Dead-end advice (some players say to draft them early, common fear says avoid) | `items/builds.md` | Style disagreement, not a fact conflict |
 | A prerequisite that one guide words differently from three others, for a late-game feature | `mechanics.md` late-game section | Resolved by P2 at medium confidence: the odd one out is a step in the same chain (two pages of one publisher network; that guide was not re-read) |
 | Which values are listed for one late-game entry (sources differ) | `puzzles/secret_puzzles.md` | Not necessarily exclusive; all values kept; the P2 explanation is unverified |
 | Differences in a few late-game entries between three sites (P2) | `puzzles/safes_and_codes.md` | Possibly differences already listed by P1's sources; both kept; unresolved |
-| Two route descriptions for one permanent addition | `items/upgrades.md` | Both kept; unresolved |
+| Two route descriptions for one permanent addition | `items/upgrades.md` | Settled on 2026-12-24 from the wiki's own page; one place, described twice |
 | Two route descriptions for one estate location (P1 against P2) | `items/upgrades.md` | Both kept; may be two routes; unresolved |
-| Three accounts of the contents of one late-game location (P1, TrueTrophies, TrueAchievements) | `puzzles/secret_puzzles.md` | Three accounts kept; unresolved |
-| A count that two groups of sources give differently, for one late-game activity (P1 guides against two P2 pages from one publisher network) | `mechanics.md`, `puzzles/late_questions.md` | Both kept; one side is a single publisher network; unresolved |
+| Three accounts of the contents of one late-game location (P1, TrueTrophies, TrueAchievements) | `puzzles/secret_puzzles.md` | Settled on 2026-12-24 from the wiki's own page and TrueTrophies; the third account is the odd one out |
+| A count that two groups of sources give differently, for one late-game activity (P1 guides against two P2 pages from one publisher network) | `mechanics.md`, `puzzles/late_questions.md` | Largely settled on 2026-12-24: the wiki's pass mark rules out the lower count; the pass mark itself is given two ways |
 | The conditions of one late-game goal | `mechanics.md` | A forum thread, TrueTrophies, TrueAchievements and a P1 patch note differ; all kept; unresolved |
 | A list size that a walkthrough states differently from its own row and from P1's wiki, and the unlock wording for one late-game option | `mechanics.md` | Both kept; unresolved |
-| A delivery timing that sources give two ways, for one late-game reward | `mechanics.md` | Both kept; unresolved |
+| A delivery timing that sources give two ways, for one late-game reward | `mechanics.md` | Settled on 2026-12-24 from the wiki's own page |
 | The order of steps on one late-game route, and which of two routes reaches one destination | `puzzles/late_board_puzzle.md` | Two orders and two routes kept; unresolved |
-| A numeric threshold in one late-game chain against the table that lists it | `puzzles/late_board_puzzle.md`, `mechanics.md` | Both kept; unexplained |
+| A numeric threshold in one late-game chain against the table that lists it | `puzzles/late_board_puzzle.md`, `mechanics.md` | Settled on 2026-12-24 from the wiki's own page; both numbers are right |
 | A naming difference inside one source, for one late-game item | `puzzles/late_board_puzzle.md` | Treated as a naming difference inside one source; unverified |
 | A count that sources give differently for one late-game feature (one figure comes from a guide title that was not opened) | `puzzles/antechamber_levers.md` | Both kept; unresolved |
 | Where one late-game reward appears (two accounts), and whether two P1 names match P2's | `puzzles/late_key_hunt.md` | Both kept; unresolved |
-| A figure that P1 and P2 give differently for one late-game feature | `puzzles/machinery.md` | Both kept; the two may describe different parts |
-| Which rule framing one puzzle uses (two framings are given) | `puzzles/parlor_three_boxes.md` | Both kept; unresolved |
-| Whether two descriptions (P1 and P2) are of the same puzzle | `puzzles/utility_closet_vac.md` | Left unresolved by the result |
-| A price floor that P1 and P2 give differently | `items/support_items.md` | Both kept; unresolved |
+| A figure that P1 and P2 give differently for one late-game feature | `puzzles/machinery.md` | Settled on 2026-12-24 from the wiki's own page; P1's figure stands |
+| Which rule framing one puzzle uses (two framings are given) | `puzzles/parlor_three_boxes.md` | Settled on 2026-12-24 from the wiki's own page; both framings say the same |
+| Whether two descriptions (P1 and P2) are of the same puzzle | `puzzles/utility_closet_vac.md` | Settled on 2026-12-24 from the wiki's own page; the same puzzle |
+| A price floor that P1 and P2 give differently | `items/support_items.md` | Settled on 2026-12-24 from the wiki's own page; P1's floor fits its totals |
 | Two descriptions (P1's and P2's) of one puzzle's settings | `puzzles/machinery.md` | Both kept; not reconciled |
-| A count of one kind of reward site that P1 and P2 give differently | `puzzles/mora_jai_boxes.md`, `items/upgrades.md` | Inventory incomplete in both; unresolved |
+| A count of one kind of reward site that P1 and P2 give differently | `puzzles/mora_jai_boxes.md`, `items/upgrades.md` | Settled on 2026-12-24 from the wiki's own page, which lists every site |
 
 ## Always-blocked categories
 

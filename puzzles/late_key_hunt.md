@@ -1,7 +1,7 @@
 # A late key hunt (late-game)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-31
+**last_reconciled:** 2026-12-24
 
 Source numbers in brackets are the P2 research result's numbering, listed in `## Sources`. Every line of this file is held at the late-game tier or above. The one-line P1 summary of the key sites is in `mechanics.md` (section "Rules that apply late in the game (late-game)"). The P1 starting water levels of the tanks are in `puzzles/machinery.md` (section "Water levels (later content)"); that file records where its numbers and this file's disagree.
 _source: P2 research 2026-10-31 refs [2][5] · capture: derived · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_
@@ -21,25 +21,25 @@ Eight keys open the eight doors of the Inner Sanctum; each use removes the key p
 3. The Clock Tower floorplan from the Drafting Studio: wait for 1:30 in-game, go through the hidden door, set the clocks.
 4. The Reservoir at 0 units: a lone black box with a moon, behind the rock pillar, opened with a regular key.
 5. The Throne Room, reached by Laboratory power, levers 9 then 3 and three microchips.
-6. A hidden station reached by the Reservoir levels 10 then 6.
-7. The Music Room, drafted on Rank 9 after at least 37 rooms have been drafted.
+6. A hidden station reached by the Reservoir levels 13 then 6.
+7. The Music Room, drafted late (what counts as late is below).
 8. The Mechanarium: eight doors each opened by a gear-icon room, or the diagonal-door trick with four mechanical rooms.
 _source: P2 research 2026-10-31 refs [2][5] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
-P1's list of the same eight names "the Safe House underground" and "Vault box 370 or the Watch Tower" where this list names a hidden station and Vault box 370; whether those are the same sites is not stated by either list.
-_source: P2 research 2026-10-31 refs [2][5] · capture: derived · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Hypothesis -- unverified]
+The hidden station and P1's "Safe House underground" are the same place, the Safehouse; the Vault key is in box 370.
+_source: https://blueprince.wiki.gg/wiki/Sanctum_Key (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
 The Clock Tower clock settings, left to right, are 5:00, 5:08, 5:57, 6:00, 7:00, 8:00, 8:05 and 9:00; P1's Fextralife source gives the same eight times.
 _source: P2 research 2026-10-31 refs [2][5] · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
-The Clock Tower's hidden door opens when in-game time reaches 1:30. The Music Room key can only spawn if the Music Room is drafted on Rank 9 after at least 37 rooms have been drafted.
+The Clock Tower's hidden door opens when in-game time reaches 1:30. The Music Room key needs one of three things, not all: the room drafted on Rank 9, or at least 36 rooms drafted before it that day, or drafted later than 7:05 PM in-game (https://blueprince.wiki.gg/wiki/Sanctum_Key, read 2026-12-24; TrueTrophies asks for Rank 9 and 37 rooms together).
 _source: P2 research 2026-10-31 refs [2] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 ## Reservoir and pumps
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-020.
 
-The Reservoir holds at most 11 units of water. At 10 the boat works between its north and south sides; at 6 the player walks down the north steps and takes the boat to a hidden station (a key site); at 0 the basin is empty and shows trunks, and a white box with a gold sun holds 3 Allowance tokens. Lowering the water: the Pump Room with power adds 4 units to its reserve tank, or a satellite experiment permanently removes 1 unit. The underground boat must be left on the north side, so a second way in and out (the elevator or an opened Tomb) is needed.
+The Reservoir holds at most 14 units of water (TrueTrophies says 11, with the boat at 10; the wiki's 14 and 13 are used here, https://blueprince.wiki.gg/wiki/Reservoir, read 2026-12-24). At 13 the boat works between its north and south sides; at 6 the player walks down the north steps and takes the boat to a hidden station (a key site); at 0 the basin is empty and shows trunks, and a white box with a gold sun holds 3 Allowance tokens. Lowering the water: the Pump Room with power adds 4 units to its reserve tank, or a satellite experiment permanently removes 1 unit. The underground boat must be left on the north side, so a second way in and out (the elevator or an opened Tomb) is needed.
 _source: P2 research 2026-10-31 refs [2][5] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 ## Sigils and the Trophy of Sigils
