@@ -12,7 +12,7 @@ _source: P1 research 2026-10-31 refs [35] · capture: derived · confidence: med
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-017.
 
-The tower room (a Drafting Studio addition) holds eight clocks and eight notes. Setting all eight clocks right gives a Sanctum Key from the drawer of the fifth grandfather clock.
+The Clock Tower (a Drafting Studio addition) holds eight clocks and eight notes. Setting all eight clocks right gives a Sanctum Key from the drawer of the fifth grandfather clock.
 _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
 ## Hint ladder
