@@ -1,4 +1,4 @@
-# Underground chess puzzle and what it leads to (late-game)
+# A late board puzzle and what it leads to (late-game)
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-31

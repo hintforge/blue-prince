@@ -32,7 +32,7 @@ _source: P1 research 2026-10-31 refs [52][56] · capture: web_fetch · confidenc
 P2 adds a second route description: from the Entrance Hall go east (left) through the larger open gate and down the path to a white picket fence with a locked gate (P1 says the gate lies south of the campsite). The clues begin in the Darkroom with the Magnifying Glass; the code itself is behind a click-to-reveal block on that page. The Orchard gives +20 steps every day (70 steps in total). The two route descriptions may be two routes; which is right is unresolved, and where the picture with the code sits is still not stated.
 _source: P2 research 2026-10-31 refs [5][13] · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
 
-The Orchard also holds a sundial, a gas valve and a shed with the Gardener's Logbook (the sundial and valve chains are in `puzzles/grotto_and_satellite.md` and `puzzles/chess_puzzle.md`).
+The Orchard also holds a sundial, a gas valve and a shed with the Gardener's Logbook (the sundial and valve chains are in `puzzles/late_estate_upgrades.md` and `puzzles/late_board_puzzle.md`).
 _source: P2 research 2026-10-31 refs [5][13] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 ### Gemstone Cavern

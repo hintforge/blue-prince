@@ -1,4 +1,4 @@
-# Sanctum keys, sigils and the water levels (late-game)
+# A late key hunt (late-game)
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-31

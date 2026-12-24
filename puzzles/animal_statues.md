@@ -1,4 +1,4 @@
-# Room 8 animal statues
+# Animal statues puzzle
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-31

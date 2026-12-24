@@ -5,7 +5,7 @@
 
 Source numbers in brackets: [35] https://blueprince.wiki.fextralife.com/Puzzles ; [37] https://blueprince.wiki.fextralife.com/Endings ; [36] https://blueprince.wiki.fextralife.com/Locations ; [48] https://blueprince.wiki.fextralife.com/Shops ; [52] https://www.reddit.com/r/BluePrince/comments/1jxyk9y/progress_routeguide_and_general_tips/ ; [53] https://www.reddit.com/r/BluePrince/comments/1k0jhq2/endgame_progress_route_major_spoilers_within/ ; [56] https://www.truetrophies.com/game/Blue-Prince/walkthrough/2
 
-Everything here is held at the late-game tier or above. The terminal functions and the Upgrade Disk rule are in `puzzles/grotto_and_satellite.md` (section "Terminal functions"); the room terminals are in `mechanics.md` (section "Terminals").
+Everything here is held at the late-game tier or above. The terminal functions and the Upgrade Disk rule are in `puzzles/late_estate_upgrades.md` (section "Terminal functions"); the room terminals are in `mechanics.md` (section "Terminals").
 _source: P1 research 2026-10-31 refs [35][53] · capture: derived · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_
 
 ## Tomb angels and candle walls
@@ -39,7 +39,7 @@ _source: P1 research 2026-10-31 refs [35][53][56] and P2 research 2026-10-31 ref
 > **Cross-system dependency** -- see `dependencies.md` DEP-008.
 > **Cross-system dependency** -- see `dependencies.md` DEP-009.
 
-Turn four gas valves (in the Apple Orchard, Schoolhouse, Hovel and Gemstone Cavern) to reach it. Within one day, draft at least one room holding each chess piece (color and duplicates do not matter) and match the manor layout to the board; the king and queen rooms are the hard part. The reward is one permanent chess power per solve (re-solve to switch); the Knight power is the only way to see the Armory. P2's account of the valves, the elevator, the six powers and the Scepter path is in `puzzles/chess_puzzle.md`.
+Turn four gas valves (in the Apple Orchard, Schoolhouse, Hovel and Gemstone Cavern) to reach it. Within one day, draft at least one room holding each chess piece (color and duplicates do not matter) and match the manor layout to the board; the king and queen rooms are the hard part. The reward is one permanent chess power per solve (re-solve to switch); the Knight power is the only way to see the Armory. P2's account of the valves, the elevator, the six powers and the Scepter path is in `puzzles/late_board_puzzle.md`.
 _source: P1 research 2026-10-31 refs [48][52][53][56] · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 4 sources, 1 languages]
 
 A castle move (set the Rook or King power one day and the other the next day) opens a further room.
@@ -53,7 +53,7 @@ _source: P1 research 2026-10-31 refs [53] and P2 research 2026-10-31 refs [5] ·
 Lvl 2 (more): you need an empty inventory and a particular constellation active.
 _source: P1 research 2026-10-31 refs [53] and P2 research 2026-10-31 refs [5] · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
-Lvl 3 (answer): with the Observatory and the Southern Cross constellation active and no items, gems, keys or gold in inventory, at 1:30 pm in-game a clock-tomb rises in the crypt chamber past the chess puzzle. Set 0109 and press; add six minutes to 0115 and press; rewind until the minute hand rests on EAST (1226) and press. This gives the Key of Aries and the raised tomb stays open. P2's TrueTrophies page gives the same three settings (1:09, 1:15, then "EAST"); the star counts it lists for the step are in `puzzles/chess_puzzle.md`.
+Lvl 3 (answer): with the Observatory and the Southern Cross constellation active and no items, gems, keys or gold in inventory, at 1:30 pm in-game a clock-tomb rises in the crypt chamber past the chess puzzle. Set 0109 and press; add six minutes to 0115 and press; rewind until the minute hand rests on EAST (1226) and press. This gives the Key of Aries and the raised tomb stays open. P2's TrueTrophies page gives the same three settings (1:09, 1:15, then "EAST"); the star counts it lists for the step are in `puzzles/late_board_puzzle.md`.
 _source: P1 research 2026-10-31 refs [53] and P2 research 2026-10-31 refs [5] · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
 ## Vault box and blank books

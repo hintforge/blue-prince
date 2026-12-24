@@ -1,4 +1,4 @@
-# Blackbridge Grotto, microchips and the Satellite Dish (late-game)
+# Late additions to the estate (late-game)
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-31
@@ -12,7 +12,7 @@ _source: P2 research 2026-10-31 refs [2][3][5][13] · capture: derived · confid
 > **Cross-system dependency** -- see `dependencies.md` DEP-004.
 > **Cross-system dependency** -- see `dependencies.md` DEP-005.
 
-The Grotto opens when the Laboratory is powered through the Boiler Room and the numbered levers 9 and 3 are flipped. The Boiler Room and the Laboratory must be built next to each other for power to reach a device in the Laboratory; the numbered-lever clue is in the periodic table in the Laboratory, and a cutscene shows the way outside. Inside are an Administrator Terminal (right of the front door) and a central pedestal with 1 Microchip and 2 empty sockets; chips stay on the pedestal unless moved (an earlier game version reset them each day). The pedestal leads to the Throne Room floorplan.
+The Blackbridge Grotto opens when the Laboratory is powered through the Boiler Room and the numbered levers 9 and 3 are flipped. The Boiler Room and the Laboratory must be built next to each other for power to reach a device in the Laboratory; the numbered-lever clue is in the periodic table in the Laboratory, and a cutscene shows the way outside. Inside are an Administrator Terminal (right of the front door) and a central pedestal with 1 Microchip and 2 empty sockets; chips stay on the pedestal unless moved (an earlier game version reset them each day). The pedestal leads to the Throne Room floorplan.
 _source: P2 research 2026-10-31 refs [2][5][13] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 Throne Room: with all 3 microchips in the central base a door opens up the mountain to the floorplan. The Throne Room costs 5 gems and is not a Blue room; it is a north Antechamber lever source and holds one of the eight Sanctum keys.

@@ -1,4 +1,4 @@
-# Classroom final exam (late-game and story)
+# A late set of questions (late-game and story)
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-31

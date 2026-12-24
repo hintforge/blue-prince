@@ -1,4 +1,4 @@
-# Clock tower clock puzzle (late-game)
+# A late clock puzzle (late-game)
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-31
@@ -23,5 +23,5 @@ _source: P1 research 2026-10-31 refs [35] · capture: derived · confidence: low
 Lvl 3 (answers): the eight times are 5:00, 5:08, 5:57, 6:00, 7:00, 8:00, 8:05 and 9:00. P2's TrueTrophies lists the same eight times, left to right.
 _source: P1 research 2026-10-31 refs [35] and P2 research 2026-10-31 refs [2] · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
-Lvl 2 (more): the tower's hidden door opens only when the in-game time reaches 1:30 (P2, TrueTrophies; the full key list is in `puzzles/sanctum_keys.md`).
+Lvl 2 (more): the tower's hidden door opens only when the in-game time reaches 1:30 (P2, TrueTrophies; the full key list is in `puzzles/late_key_hunt.md`).
 _source: P2 research 2026-10-31 refs [2] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]

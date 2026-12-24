@@ -1,4 +1,4 @@
-# Red envelopes (late-game)
+# A late set of letters (late-game)
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-31

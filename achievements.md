@@ -164,7 +164,7 @@ _source: P1 research 2026-10-31 refs [49][50] · capture: web_fetch · confidenc
 - **puzzle-tier:** 2
 - **spoiler:** late-game
 - **source:** P1 research 2026-10-31 refs [41][42][43][45]; P2 research 2026-10-31 refs [10][14]
-- **notes:** P1 did not reproduce the exam answers; P2 did, and they are held at the story tier in `puzzles/final_exam.md`. The achievement itself is confirmed by 4 sources; the question count (40 against 46) is contradicted.
+- **notes:** P1 did not reproduce the exam answers; P2 did, and they are held at the story tier in `puzzles/late_questions.md`. The achievement itself is confirmed by 4 sources; the question count (40 against 46) is contradicted.
 
 ## Collection
 
@@ -214,7 +214,7 @@ _source: P1 research 2026-10-31 refs [49][50] · capture: web_fetch · confidenc
 - **puzzle-tier:** 2
 - **spoiler:** late-game
 - **source:** P1 research 2026-10-31 refs [37][41][43]; P2 research 2026-10-31 refs [2]
-- **notes:** The rule for reading a sigil is still not reproduced; P2's text descriptions of the eight sigils are in `puzzles/sanctum_keys.md`. P2 places the trophy on the Entrance table and P1 in the Inner Sanctum foyer (unreconciled). Confirmed: 3 sources.
+- **notes:** The rule for reading a sigil is still not reproduced; P2's text descriptions of the eight sigils are in `puzzles/late_key_hunt.md`. P2 places the trophy on the Entrance table and P1 in the Inner Sanctum foyer (unreconciled). Confirmed: 3 sources.
 
 ### Trophy of Trophies
 
@@ -277,7 +277,7 @@ _source: P1 research 2026-10-31 refs [49][50] · capture: web_fetch · confidenc
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** the Gallery puzzle's key, which only works entering Rank 8
-- **vector-binding:** `puzzles/room_8_statues.md`
+- **vector-binding:** `puzzles/animal_statues.md`
 - **enemy-tier:** 2
 - **puzzle-tier:** 2
 - **spoiler:** late-game

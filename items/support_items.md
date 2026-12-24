@@ -56,7 +56,7 @@ _source: P1 research 2026-10-31 refs [24][51] · capture: web_fetch · confidenc
 P2 did not settle it: TrueAchievements describes the Lockpick Kit only as a "chance of being able to open a door without the need for a key", and neither P2 page says whether a lock allows one attempt or retries.
 _source: P2 research 2026-10-31 refs [12][13] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
-A late laboratory effect named "permanently increase lockpicking skill" also exists (P2, TrueAchievements); it is held at the late-game tier because it comes from the satellite-era experiments (`puzzles/grotto_and_satellite.md`).
+A late laboratory effect named "permanently increase lockpicking skill" also exists (P2, TrueAchievements); it is held at the late-game tier because it comes from the satellite-era experiments (`puzzles/late_estate_upgrades.md`).
 _source: P2 research 2026-10-31 refs [13] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 ## Contraption recipes (Workshop)

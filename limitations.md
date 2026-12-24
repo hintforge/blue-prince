@@ -108,15 +108,15 @@ Candidates (Stage 0 search 2026-10-31, merged with the P1 and P2 research result
 | Two route descriptions for one permanent addition | `items/upgrades.md` | Both kept; unresolved |
 | Two route descriptions for one estate location (P1 against P2) | `items/upgrades.md` | Both kept; may be two routes; unresolved |
 | Three accounts of the contents of one late-game location (P1, TrueTrophies, TrueAchievements) | `puzzles/secret_puzzles.md` | Three accounts kept; unresolved |
-| A count that two groups of sources give differently, for one late-game activity (P1 guides against two P2 pages from one publisher network) | `mechanics.md`, `puzzles/final_exam.md` | Both kept; one side is a single publisher network; unresolved |
+| A count that two groups of sources give differently, for one late-game activity (P1 guides against two P2 pages from one publisher network) | `mechanics.md`, `puzzles/late_questions.md` | Both kept; one side is a single publisher network; unresolved |
 | The conditions of one late-game goal | `mechanics.md` | A forum thread, TrueTrophies, TrueAchievements and a P1 patch note differ; all kept; unresolved |
 | A list size that a walkthrough states differently from its own row and from P1's wiki, and the unlock wording for one late-game option | `mechanics.md` | Both kept; unresolved |
 | A delivery timing that sources give two ways, for one late-game reward | `mechanics.md` | Both kept; unresolved |
-| The order of steps on one late-game route, and which of two routes reaches one destination | `puzzles/chess_puzzle.md` | Two orders and two routes kept; unresolved |
-| A numeric threshold in one late-game chain against the table that lists it | `puzzles/chess_puzzle.md`, `mechanics.md` | Both kept; unexplained |
-| A naming difference inside one source, for one late-game item | `puzzles/chess_puzzle.md` | Treated as a naming difference inside one source; unverified |
+| The order of steps on one late-game route, and which of two routes reaches one destination | `puzzles/late_board_puzzle.md` | Two orders and two routes kept; unresolved |
+| A numeric threshold in one late-game chain against the table that lists it | `puzzles/late_board_puzzle.md`, `mechanics.md` | Both kept; unexplained |
+| A naming difference inside one source, for one late-game item | `puzzles/late_board_puzzle.md` | Treated as a naming difference inside one source; unverified |
 | A count that sources give differently for one late-game feature (one figure comes from a guide title that was not opened) | `puzzles/antechamber_levers.md` | Both kept; unresolved |
-| Where one late-game reward appears (two accounts), and whether two P1 names match P2's | `puzzles/sanctum_keys.md` | Both kept; unresolved |
+| Where one late-game reward appears (two accounts), and whether two P1 names match P2's | `puzzles/late_key_hunt.md` | Both kept; unresolved |
 | A figure that P1 and P2 give differently for one late-game feature | `puzzles/machinery.md` | Both kept; the two may describe different parts |
 | Which rule framing one puzzle uses (two framings are given) | `puzzles/parlor_three_boxes.md` | Both kept; unresolved |
 | Whether two descriptions (P1 and P2) are of the same puzzle | `puzzles/utility_closet_vac.md` | Left unresolved by the result |
