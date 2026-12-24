@@ -10,9 +10,9 @@
 
 ```
 corpus-core-version: 6
-game-version: "latest as of 2026-10-31"
+game-version: "latest as of 2026-12-24"
 game-version-platform: "PC (Windows/macOS), PS5, Xbox Series X|S, Switch 2"
-game-version-as-of: 2026-10-31
+game-version-as-of: 2026-12-24
 vector-extensions: puzzles
 ```
 
