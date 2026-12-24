@@ -23,7 +23,7 @@ _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: m
 Lvl 3 (step by step): the titles are THINK, PONDER, REALIZE, RUMINATE. Two open paintings open the right case (2 gems); four open the left case (a numbered key that a later puzzle needs). P2's TrueTrophies lists the same four words.
 _source: P1 research 2026-10-31 refs [1][35] and P2 research 2026-10-31 refs [9] · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
-## Painting clues added by P2 (late-game)
+## More painting clues (late-game)
 
 P2 source numbers: [9] https://i2.truetrophies.com/game/Blue-Prince/walkthrough/13 ; [14] https://www.trueachievements.com/game/Blue-Prince/walkthrough/5 ; [19] https://blueprince.wiki.fextralife.com/Progression.
 

@@ -31,7 +31,7 @@ _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: m
 A French page also lists an underground red-door code (MAY8) that the English wiki page does not; P2's TrueTrophies and a Russian VGTimes page give the same code (the Russian page ties it to the Boiler Room red fuse). [translated from: French, Russian]
 _source: P1 research 2026-10-31 refs [60] and P2 research 2026-10-31 refs [5][9][22] · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 3 sources, 3 languages]
 
-## Safes, codes and passwords added by P2 (late-game)
+## More safes, codes and passwords (late-game)
 
 Source numbers in brackets are the P2 research result's numbering, listed in `## Sources (P2)`. Locations of the hidden safes: a corner of the Boudoir; the Drawing Room (pull the left candle on the fireplace); the Office (a switch in the desk drawer); beside the Study door; the Drafting Studio (a tiny safe on the table, needs the Magnifying Glass, costs no gem); the Orchard gate (no gem or red letter). Each of the first four safes holds a gem (free gems).
 _source: P2 research 2026-10-31 refs [9][22] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
@@ -51,7 +51,7 @@ _source: P2 research 2026-10-31 refs [9][14][22] · capture: browser_fetch · co
 Clue-level help (not the codes): the Commissary has a staff notice that matters for the Security Terminal; the Drafting Studio safe needs a calendar and a magnifying glass; the Office safe needs a switch in a desk drawer.
 _source: P2 research 2026-10-31 refs [9][22] · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
-## Sources (P2)
+## Sources
 
 - TrueTrophies walkthrough (i2.truetrophies.com/game/Blue-Prince/walkthrough/): [5] page 12 ; [9] page 13
 - [14] https://www.trueachievements.com/game/Blue-Prince/walkthrough/5

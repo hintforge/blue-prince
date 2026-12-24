@@ -10,7 +10,7 @@
 
 This file is the corpus's single source of truth for "what achievements does this game have, and what do I need to do for each one." The reader treats it as authoritative for trigger conditions, point-of-no-return windows and missability. Hidden achievements (`hidden: yes`) keep their name here but the reader gates the heading until the dials allow it. Triggers are paraphrased, never the platform's description text. All 16 triggers come from guides and wikis dated 2025-04 or later (one undated); only the 5 non-hidden achievements have public Steam conditions, so version changes after patch 1.6 may not be reflected. Each entry's tiers are the strictest of its name and its trigger.
 
-Platform differences (PS5 and Xbox lists, as read by P1): the Xbox/Windows list has the same 16 names worth 1,000 Gamerscore. The PlayStation 5 list has 17 trophies (8 silver, 8 gold, 1 platinum): the same 16 names plus a platinum, "Case Closed", for completing the Trophy Case; on that list the case-completing trophy's description reads "Collect all 16 trophies" instead. The Switch 2 list was not found.
+Platform differences (PS5 and Xbox lists): the Xbox/Windows list has the same 16 names worth 1,000 Gamerscore. The PlayStation 5 list has 17 trophies (8 silver, 8 gold, 1 platinum): the same 16 names plus a platinum, "Case Closed", for completing the Trophy Case; on that list the case-completing trophy's description reads "Collect all 16 trophies" instead. The Switch 2 list was not found.
 _source: P1 research 2026-10-31 refs [49][50] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
 ## Progression

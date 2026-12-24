@@ -81,7 +81,7 @@ The Workshop combines inventory items:
 
 _source: P1 research 2026-10-31 refs [41][42] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]
 
-P2's TrueAchievements walkthrough (page 4, truncated after three recipes) repeats the Burning Glass, Power Hammer and Jack Hammer recipes, so those three have a third publication; the five recipes it did not reach are all in the table above from P1, so P2's "remaining 5 unknown" gap is closed by P1. The Power Hammer (crafted at the Workshop) is a different object from the plain Sledge Hammer base item.
+P2's TrueAchievements walkthrough (page 4, truncated after three recipes) repeats the Burning Glass, Power Hammer and Jack Hammer recipes, so those three have a third publication; the five recipes it did not reach are all in the table above from P1, so P2's "remaining 5 unknown" gap is closed. The Power Hammer (crafted at the Workshop) is a different object from the plain Sledge Hammer base item.
 _source: P1 research 2026-10-31 refs [41][42] and P2 research 2026-10-31 refs [13] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 1 languages]
 
 What the Burning Glass is used for (late-game): candles and fuses in the Chapel, the Freezer, the Abandoned Mine, the Tomb, the Trading Post dynamite and the Tunnel torches. What the Power Hammer breaks (late-game): weak walls in the Greenhouse, the Freezer, the Secret Garden, the Weight Room, the Basement crate-maze and the Precipice chess-room.

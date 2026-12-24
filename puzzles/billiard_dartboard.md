@@ -29,7 +29,7 @@ _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: m
 Solving 40 rounds earns an achievement; progress carries across runs and a wrong throw resets the series.
 _source: P1 research 2026-10-31 refs [35][41][42][43][44] · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · achievement: bullseye_trophy · achievement-hidden: yes · trigger_type: threshold · missable: no_ [Confirmed: 5 sources, 1 languages]
 
-## Method added by P2 (late-game)
+## Method (late-game)
 
 Source number [9] is P2's TrueTrophies page 13 (Puzzle Solutions). The maths runs from the centre outward: the bullseye-to-triple space, the triple, the triple-to-double space, then the double. The colours give the operation: Blue adds, Yellow subtracts, Pink multiplies, Purple divides. The modifiers are: a square in the bullseye; a diamond (reverse the digits); a one-third-filled mark (divide by 3); 2, 4 or 6 wavy lines (round to 1, 10 or 100); an X (ignore); a slash (halve); two dots (double). The red X, slash and two dots agree with P1's chalk-mark description.
 _source: P2 research 2026-10-31 refs [9] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]

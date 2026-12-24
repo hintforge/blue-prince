@@ -40,7 +40,7 @@ _source: P1 research 2026-10-31 refs [35] · capture: derived · confidence: low
 In the room with the water tanks, the starting levels are: Fountain 12, The Pool 8, Reservoir 14, Aquarium 6, Greenhouse 1, Kitchen 0; getting the Fountain below full opens the Fountain Entrance gate.
 _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
-## Added by P2
+## More details
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-003.
 > **Cross-system dependency** -- see `dependencies.md` DEP-020.
