@@ -12,8 +12,8 @@ Aggregated from every `vector: lore` claim in the corpus. Story-tier content liv
 | The red envelopes' contents are all letters | `puzzles/late_letters.md` section "Story content" | story |
 | The passwords' derivation from story characters | `puzzles/secret_puzzles.md` section "Blackbridge terminals" | story |
 | The final exam's answer list (lore terms and names) | `puzzles/late_questions.md` section "The forty-six answers" | story |
-| The Blue Tent memos' lore clues | `items/upgrades.md` section "Added by P2" | story |
+| The Blue Tent memos' lore clues | `items/upgrades.md` section "More upgrade details" | story |
 | That a second ending exists (not an achievement) | `puzzles/late_estate_upgrades.md` section "Satellite Dish" | story |
-| The red letters in the first four safes | `puzzles/safes_and_codes.md` section "Safes, codes and passwords added by P2" | story |
+| The red letters in the first four safes | `puzzles/safes_and_codes.md` section "More safes, codes and passwords (late-game)" | story |
 
 _source: P1 research 2026-10-31 refs [35][37] and P2 research 2026-10-31 refs [3][10][13] · capture: derived · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_ [Single source -- verify · class:community-wiki]
