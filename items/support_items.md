@@ -1,7 +1,7 @@
 # Blue Prince -- Support items
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-24
+**last_reconciled:** 2026-12-25
 
 Utility items, keys and where to buy them. The wiki.gg Items page (last edited 2025-06-18) may miss later additions. Source numbers in brackets are listed in `## Sources`.
 
@@ -105,7 +105,7 @@ _source: P1 research 2026-10-31 refs [24][48] · capture: web_fetch · confidenc
 Buy out the entire Showroom (all four shown items) and then the final Trophy of Wealth item for 100 coins; you need about 300 coins in a run (the shop page lists items at 20-80 coins). Not missable.
 _source: P1 research 2026-10-31 refs [25][41][42][43][48] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: trophy_of_wealth · achievement-hidden: no · trigger_type: mastery · missable: no_ [Confirmed: 5 sources, 1 languages]
 
-P2 (TrueAchievements walkthrough page 5): the Showroom (rare) offers 4 of 6 items: Moon Pendant 30, Silver Spoon 30, Chronograph 30, Ornate Compass 50, Emerald Bracelet 60, Master Key 80. After four purchases the Trophy of Wealth item costs 100 gold; the run needs 240 gold (120 with a constellation buff) up to 320. The Sail Sale constellation (half price) first appears at 18 stars, then at 23, 27, 30, 32, 35, 38, 42, 43, 46, 47 and 48. The wiki's Showroom page gives the rule behind the four: two come from Moon Pendant, Chronograph and Emerald Bracelet, two from Ornate Compass, Silver Spoon and Master Key. It puts the four together at 130 to 220 gold, which only works if one of them costs 20, so P1's lowest price of 20 fits and the 30-gold list has one item too high (the guide's own sum; https://blueprince.wiki.gg/wiki/Showroom and https://blueprince.wiki.gg/wiki/Trophies, read 2026-12-24).
+P2 (TrueAchievements walkthrough page 5): the Showroom (rare) offers 4 of 6 items: Moon Pendant 30, Silver Spoon 30, Chronograph 30, Ornate Compass 50, Emerald Bracelet 60, Master Key 80. After four purchases the Trophy of Wealth item costs 100 gold; the run needs 240 to 320 gold. That page also says 120 with a constellation buff, but the wiki says the half-price constellation (The Sail) works only in the Commissary, Kitchen, Locksmith and Bookshop, so do not count on it here (https://blueprince.wiki.gg/wiki/Constellations , read 2026-12-24). The Sail first appears at 15 stars, then at 18, 23, 27, 30, 32, 35, 38, 42, 43, 46, 47 and 48. The wiki's Showroom page gives the rule behind the four: two come from Moon Pendant, Chronograph and Emerald Bracelet, two from Ornate Compass, Silver Spoon and Master Key. It puts the four together at 130 to 220 gold, which only works if one of them costs 20, so P1's lowest price of 20 fits and the 30-gold list has one item too high (the guide's own sum; https://blueprince.wiki.gg/wiki/Showroom and https://blueprince.wiki.gg/wiki/Trophies, read 2026-12-24).
 _source: P2 research 2026-10-31 refs [14] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: trophy_of_wealth · achievement-hidden: no · trigger_type: mastery · missable: no_ [Single source -- verify · class:editorial-en]
 
 The Gift Shop is a secret room that joins the draft pool after the first arrival at the goal room; souvenirs cost 10-400 coins, and the Swim Bird Plushie (110 coins) unlocks a challenge mode.

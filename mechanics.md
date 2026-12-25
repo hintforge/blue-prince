@@ -1,7 +1,7 @@
 # Blue Prince -- Mechanics Reference
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-24
+**last_reconciled:** 2026-12-25
 
 Core rules of the shifting manor, steps, resources and the late-game structure, from the Stage 0 pass and the P1 and P2 research results (2026-10-31). Source numbers in brackets (for example [24]) are listed in `## Sources` at the end; claims whose `_source:` line says P2 use the P2 numbering listed in `## Sources (P2)`. Room lists are in `sections/rooms.md`, items in `items/`, puzzles in `puzzles/`. The unlock chains P2 researched are in `items/upgrades.md` and the files of `puzzles/`.
 
@@ -135,7 +135,7 @@ _source: P1 research 2026-10-31 refs [1][26] · capture: web_fetch · confidence
 
 ## Stars and constellations
 
-Each star count unlocks a constellation (a daily effect): 1 star North Star (1 coin); 2 The Twins (2 trunks at the Entrance); 3 The Slice (3 steps); 4 Diamondus Minor (1 gem); 5 The Southern Cross (4 exit rooms more common); 7 Farmer's Apple (apples +5 steps); 8 Clavis (1 key); 11 Diamondus Major (5 gems); 12 Draxus (dead ends more common); 15 The Sail (the page text is cut off after this entry, so later constellations are a gap). The Observatory is where they are used.
+Each star count unlocks a constellation (a daily effect): 1 star North Star (1 coin); 2 The Twins (2 trunks at the Entrance); 3 The Slice (3 steps); 4 Diamondus Minor (1 gem); 5 The Southern Cross (4 exit rooms more common); 7 Farmer's Apple (apples +5 steps); 8 Clavis (1 key); 11 Diamondus Major (5 gems); 12 Draxus (dead ends more common); 15 The Sail (half price in the Commissary, Kitchen, Locksmith and Bookshop only); 20 Florealis (Green Rooms more likely to hold special flowers). One more comes much later. The last two entries are from https://blueprince.wiki.gg/wiki/Constellations , read 2026-12-24. The Observatory is where they are used.
 _source: P2 research 2026-10-31 refs [9] · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
 ## Terminals
@@ -263,7 +263,7 @@ _source: P1 research 2026-10-31 refs [24][26][28][41] · capture: web_fetch · c
 Dare Mode: unlocked by buying the Swim Bird Plushie in the Mount Holly Gift Shop (110 coins); a Dare Letter appears in the Entrance Hall, one new dare is added each day until four (or up to eight in the longer letter) are revealed, and breaking any one fails the challenge. The trophy needs the goal room to be reached after four dares are revealed and none broken; breaking a dare means starting a new save in Dare Mode. The wiki lists 24 dares in exact wording (examples: never touch the center door in the Entrance Hall; always pick the first floorplan in the Entrance Hall; always have at least 20 steps; never draft Den again; end each day with 0 keys, 0 gems and 0 coins).
 _source: P1 research 2026-10-31 refs [28][41][42][43] · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · achievement: dare_bird_trophy · achievement-hidden: yes · trigger_type: branch · genre: roguelike · missable: yes_ [Confirmed: 4 sources, 1 languages]
 
-Dare Mode details from P2 (TrueTrophies and TrueAchievements, one publisher network): reach the goal room once, build the Mount Holly Gift Shop (available only after that), buy the Swim Bird Plushie for 110 gold, choose Call it a Day, then Save and Quit and pick Dare Mode on a new save. At least 4 dares must be active (day 4, or a Laboratory experiment for extra dares early); dares accumulate to a maximum of 8; breaking one loses the day, which restarts with the same dares; the goal room cannot be reached before four dares. A new save starts with no floorplans, Allowance tokens or permanent upgrades. One row says "no puzzle first" is needed before buying the plushie, while the other needs the goal room reached first; the wording is not reconciled.
+Dare Mode details from P2 (TrueTrophies and TrueAchievements, one publisher network): reach the goal room once, build the Mount Holly Gift Shop (available only after that), buy the Swim Bird Plushie for 110 gold, choose Call it a Day, then Save and Quit and pick Dare Mode on a new save. At least 4 dares must be active (day 4, or a Laboratory experiment for extra dares early); dares accumulate to a maximum of 8; breaking one loses the day, which restarts with the same dares; the goal room cannot be reached before four dares. A new save starts with no floorplans, Allowance tokens or permanent upgrades. The goal room does come first: the Gift Shop joins the draft pool only after it is reached once. Buying the plushie unlocks Dare Mode for every save file (https://blueprince.wiki.gg/wiki/Gift_Shop , read 2026-12-25).
 _source: P2 research 2026-10-31 refs [11][15] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · achievement: dare_bird_trophy · achievement-hidden: yes · trigger_type: branch · genre: roguelike · missable: yes_ [Single source -- verify · class:editorial-en]
 
 The Dare list as one TrueTrophies walkthrough gives it (it says it lists 28 Dares but "could not find a complete list", and this result's row names 24, which is also the count on P1's Fextralife page; and wiki.gg lists the same 24; none verified against the game): leave the Mt. Holly Blueprint on the Entrance Hall table; never draft all 5 rooms in a rank; open each locked trunk each day (this page counts the Garage trunk; wiki.gg says it does not count, and neither do the Reservoir and Treasure Trove chests); spend 30 seconds in the Lavatory each day; draft six different room colours per day; always draft a Red Room when one is drawn; end each day with 0 keys, 0 gems and 0 coins; never enter a room more than 3 times; never exit via the Entrance Hall; carry no more than two special items; never ride elevators (the Foundation, the Chamber of Mirrors, the Gas Elevator); never eat fruit; never draft from a south-facing door; make exactly 1 purchase or trade in each shop drafted; end each day with at least 1 gem; draft the most expensive floorplan when you have 3 or more gems; always have at least 20 steps; press only the correct numbers in the Billiard Room; use at most one switch or button per Utility Closet; open an empty box in each Parlor; never step in the Pool; never touch the Entrance Hall centre door; never draft the Den again; always pick the first floorplan when drafting in the Entrance Hall. In the author's own run the Den and the Aquarium were instant-loss rooms.
@@ -312,8 +312,8 @@ _source: P1 research 2026-10-31 refs [1][5][6][9][58][62] · capture: web_fetch 
 
 ## Combat
 
-No combat system or enemies appeared in any page read. Still unverified (the P1 result marks this a hypothesis).
-_source: P1 research 2026-10-31 refs [3][37][26][35][48] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Hypothesis -- unverified]
+The game has no combat and no enemies.
+_source: the guide's owner, who plays the game, told to setup 2026-10-31; no page read shows combat (P1 research 2026-10-31 refs [3][37][26][35][48]) · capture: player report · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:player-report]
 
 ## Sources
 

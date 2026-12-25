@@ -13,4 +13,4 @@ Lookup hub for things the player carries, earns or spends. Files exist for the c
 
 _source: P1 research 2026-10-31 refs [3][24] · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
-Categories with no file: weapons (no combat system was found), ammo (absent), crafting materials (absent), abilities (none found beyond what the puzzle files cover). If one is later proven present, promote it from `_overflow/`.
+Categories with no file: weapons (the game has no combat), ammo (absent), crafting materials (absent), abilities (none found beyond what the puzzle files cover). If one is later proven present, promote it from `_overflow/`.

@@ -139,7 +139,7 @@ _source: P1 research 2026-10-31 refs [49][50] · capture: web_fetch · confidenc
 - **id:** trophy_of_wealth
 - **hidden:** no
 - **trigger_type:** mastery
-- **trigger:** Buy out the whole Showroom and then the final item, needing about 300 coins in one run (P2: 240 to 320, or 120 with a constellation buff).
+- **trigger:** Buy out the whole Showroom and then the final item, needing about 300 coins in one run (P2: 240 to 320; the half-price constellation does not work in the Showroom, per the wiki).
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** none

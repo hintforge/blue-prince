@@ -1,7 +1,7 @@
 # Sections -- Room lookup
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-01
+**last_reconciled:** 2026-12-25
 
 Room inventory from the wiki.gg Room Directory [2] and the Fextralife Rooms, Room Types and Shops pages [46][47][48] (all P1, 2026-10-31). Treat the Directory as a starting point: it lists 8 rooms per colored group, while Fextralife counts more because of multicolor and added rooms. Rarity is draw frequency, not rank. Each row hides or shows on its own `tier`. Rooms the research did not describe beyond a name are listed by name only; per-room effects for all 110 rooms are a gap.
 
@@ -15,7 +15,7 @@ Room inventory from the wiki.gg Room Directory [2] and the Fextralife Rooms, Roo
 | Bedroom (violet), steps | Bedroom (Commonplace, +2 on entry); Boudoir (Normal); Guest Bedroom (Commonplace, +10); Nursery (Commonplace); Servant's Quarters (Uncommon); Bunk Room (Uncommon, counts as 2 Bedrooms); Her Ladyship's Chamber (Rare); Master Bedroom (Rare; +1 step per room; East Wing only) | none |
 | Hallway (orange), many doors | Hallway; West Wing Hall (Normal; West Wing only); East Wing Hall (Uncommon; East Wing only); Corridor (always unlocked); Passageway; Secret Passage (Uncommon); Foyer (Uncommon); Great Hall (Uncommon, 7 locked doors) | none |
 | Hallway, Studio | Vestibule (Uncommon; Studio) | progression |
-| Hallway, found | Tunnel (Normal; found through the Studio) | late-game |
+| Hallway, found | Tunnel (Normal; its floorplan is found on the grounds, not in the Studio) | late-game |
 | Green Room (green), gems and dig spots, mostly along edges | Terrace; Patio; Courtyard; Cloister; Veranda; Greenhouse; Morning Room (Rare); Secret Garden (Rare) | none |
 | Green Room, Studio or outer | Solarium (Studio); Root Cellar (outer) | progression |
 | Green Room, found | Conservatory (found) | late-game |
