@@ -55,7 +55,7 @@ Offering 1-80 coins at the Shrine gives one blessing at a time; removing your go
 _source: P1 research 2026-10-31 refs [1][61] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
 What an offering costs: every blessing covers two neighbouring amounts, so the lower one is enough. Three days: Dancer 1, High Roller 3, Gardener 5, Tinkerer 7, General 9, Chef 11, Monk 13, Berry Picker 15. Each further day, up to seven, costs 16 more. The 2025 Reddit figures (one, three, five coins) are the same prices.
-_source: https://blueprince.wiki.gg/wiki/Shrine (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]
+_source: https://blueprince.wiki.gg/wiki/Shrine (read 2026-12-24) ; P1 research 2026-10-31 refs [52][61] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 1 languages]
 
 TrueTrophies page 13 lists the same costs except for two three-day ones, Chef 7 and Tinkerer 11: that is the order before Patch 1.7.3, which swapped those two. Use Tinkerer 7 and Chef 11.
 _source: P2 research 2026-10-31 refs [9] ; P1 research 2026-10-31 refs [1] ; https://blueprince.wiki.gg/wiki/Shrine (read 2026-12-24) · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]

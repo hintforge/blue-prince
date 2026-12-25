@@ -132,7 +132,7 @@ _source: P1 research 2026-10-31 refs [49][50] · capture: web_fetch · confidenc
 - **puzzle-tier:** 2
 - **spoiler:** late-game
 - **source:** P1 research 2026-10-31 refs [41][42][43][44]; P2 research 2026-10-31 refs [14]
-- **notes:** P1: arrives by mail days later; P2 (TrueAchievements): collected from the next day's Mail Room; the timing is unreconciled. The console lists describe it as winning a sweepstakes, which is the same event. Mastery over threshold because the count is within one day. Confirmed: 4 sources.
+- **notes:** The package can be in the Mail Room on any day after the one with 20 dead ends, so it waits until that room is drafted (`mechanics.md`). The console lists describe it as winning a sweepstakes, which is the same event. Mastery over threshold because the count is within one day. Confirmed: 4 sources.
 
 ### Trophy of Wealth
 
@@ -155,7 +155,7 @@ _source: P1 research 2026-10-31 refs [49][50] · capture: web_fetch · confidenc
 - **id:** diploma_trophy
 - **hidden:** yes
 - **trigger_type:** mastery
-- **trigger:** Draft all the Classrooms and ace the final exam (P1: 40 questions; P2: 46 questions, an A or A+ is needed).
+- **trigger:** Draft all the Classrooms and ace the final exam (46 questions; other guides say 40). wiki.gg says an A- is enough, at 42 correct answers; TrueTrophies asks for an A, at 45.
 - **missable:** no (answers are locked in once given; retry behavior is not stated)
 - **ponr-window:** retry behavior not stated
 - **prereqs:** drafting the Schoolhouse and the Classroom
@@ -163,8 +163,8 @@ _source: P1 research 2026-10-31 refs [49][50] · capture: web_fetch · confidenc
 - **enemy-tier:** 2
 - **puzzle-tier:** 2
 - **spoiler:** late-game
-- **source:** P1 research 2026-10-31 refs [41][42][43][45]; P2 research 2026-10-31 refs [10][14]
-- **notes:** P1 did not reproduce the exam answers; P2 did, and they are held at the story tier in `puzzles/late_questions.md`. The achievement itself is confirmed by 4 sources; the question count (40 against 46) is contradicted.
+- **source:** P1 research 2026-10-31 refs [41][42][43][45]; P2 research 2026-10-31 refs [10][14]; https://blueprince.wiki.gg/wiki/Trophies (read 2026-12-24)
+- **notes:** P1 did not reproduce the exam answers; P2 did, and they are held at the story tier in `puzzles/late_questions.md`. The achievement itself is confirmed by 4 sources; the question count (40 against 46) and the pass mark (42 against 45) are contradicted.
 
 ## Collection
 

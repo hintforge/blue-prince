@@ -23,7 +23,7 @@ _source: P2 research 2026-10-31 refs [2][3][4][5] · capture: browser_fetch · c
 > **Cross-system dependency** -- see `dependencies.md` DEP-005.
 
 Three microchips exist, each a different size. The smallest starts on the Grotto pedestal. The middle one is sealed in the Entrance Hall vase on the west side (on your right when you look out towards the grounds); smash it with a Sledge Hammer, holding the pointer on the vase for a moment. The largest is buried on the West Path just right of the bridge; dig there with a Shovel, again holding the pointer still for a moment. All three can be carried together: they count as separate items. A lost chip returns the next day where it was found, and chips left in a holder stay there. The book A New Clue, from the Bookshop, holds the clues to both hidden ones.
-_source: https://blueprince.wiki.gg/wiki/Microchip (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
+_source: https://blueprince.wiki.gg/wiki/Microchip (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
 ## Satellite Dish
 

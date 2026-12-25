@@ -27,7 +27,7 @@ Lvl 3 (worked example): the page's worked example gives the Blue box.
 _source: P1 research 2026-10-31 refs [35] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
 The rule as the letter in the room words it: at least one box shows only true statements, at least one box shows only false statements, and only one box holds the prize; the third box can be either. TrueTrophies' "one lies, one tells the truth, one is free" says the same in fewer words. A Parlor with the two-Wind-up-Key upgrade gives about a 66 percent chance when guessing blind.
-_source: https://blueprince.wiki.gg/wiki/Parlor (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 languages]
+_source: https://blueprince.wiki.gg/wiki/Parlor (read 2026-12-24) ; P1 research 2026-10-31 refs [35] ; https://i2.truetrophies.com/game/Blue-Prince/walkthrough/11 ; https://i2.truetrophies.com/game/Blue-Prince/walkthrough/13 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 1 languages]
 
 ## Reward link
 

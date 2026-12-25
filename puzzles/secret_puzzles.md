@@ -19,7 +19,7 @@ P2 names the seven angel statues by what each holds, in order: Hoe, Pizza Spatul
 _source: P2 research 2026-10-31 refs [5] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 What the candle walls hold: the near pair of candles, on the left as you enter the main chamber, opens onto an Upgrade Disk and Ivory Dice (the wiki counts four dice the first time, TrueTrophies six; two on later days). The far pair opens Clara Epsen's tomb, with the Diary Key behind the portrait and a violet Mora Jai box, which holds the Allowance Token. TrueAchievements puts the key and token at the first wall; the wiki and TrueTrophies agree against it.
-_source: https://blueprince.wiki.gg/wiki/Tomb (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
+_source: https://blueprince.wiki.gg/wiki/Tomb (read 2026-12-24) ; P2 research 2026-10-31 refs [5] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
 ## Antechamber levers
 
