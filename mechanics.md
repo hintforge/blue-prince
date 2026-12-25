@@ -135,7 +135,7 @@ _source: P1 research 2026-10-31 refs [1][26] · capture: web_fetch · confidence
 
 ## Stars and constellations
 
-Each star count unlocks a constellation (a daily effect): 1 star North Star (1 coin); 2 The Twins (2 trunks at the Entrance); 3 The Slice (3 steps); 4 Diamondus Minor (1 gem); 5 The Southern Cross (4 exit rooms more common); 7 Farmer's Apple (apples +5 steps); 8 Clavis (1 key); 11 Diamondus Major (5 gems); 12 Draxus (dead ends more common); 15 The Sail (half price in the Commissary, Kitchen, Locksmith and Bookshop only); 20 Florealis (Green Rooms more likely to hold special flowers). One more comes much later. The last two entries are from https://blueprince.wiki.gg/wiki/Constellations , read 2026-12-24. The Observatory is where they are used.
+Each star count unlocks a constellation (a daily effect): 1 star North Star (1 coin); 2 The Twins (2 trunks at the Entrance); 3 The Slice (3 steps); 4 Diamondus Minor (1 gem); 5 The Southern Cross (4 exit rooms more common); 7 Farmer's Apple (apples +5 steps); 8 Clavis (1 key); 11 Diamondus Major (5 gems); 12 Draxus (dead ends more common); 15 The Sail (half price in the Commissary, Kitchen, Locksmith and Bookshop only); 20 Florealis (Green Rooms more likely to hold special flowers). Two more come much later, at 50 and at 100 stars. The last two entries are from https://blueprince.wiki.gg/wiki/Constellations , read 2026-12-24. The Observatory is where they are used.
 _source: P2 research 2026-10-31 refs [9] · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
 ## Terminals
@@ -313,7 +313,7 @@ _source: P1 research 2026-10-31 refs [1][5][6][9][58][62] · capture: web_fetch 
 ## Combat
 
 The game has no combat and no enemies.
-_source: the guide's owner, who plays the game, told to setup 2026-10-31; no page read shows combat (P1 research 2026-10-31 refs [3][37][26][35][48]) · capture: player report · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:player-report]
+_source: a player's statement, 2026-10-31; no page read shows combat (P1 research 2026-10-31 refs [3][37][26][35][48]) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:player-report]
 
 ## Sources
 
